@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GuitarLA - Tu tienda de guitarras premium. Encuentra las mejores guitarras con la mejor calidad y sonido.">
+    <title>GuitarLA - Venta de Guitarras</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════
+         HEADER
+         ═══════════════════════════════════════════ -->
+    <header class="header">
+        <div class="header__contenido">
+            <img src="img/logo.svg" alt="GuitarLA Logo" class="logo">
+
+            <nav class="nav" id="main-nav">
+                <a href="#">Inicio</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#tienda">Tienda</a>
+                <a href="#blog">Blog</a>
+                <div class="cart-icon-container" id="cart-icon">
+                    <img src="img/carrito.png" alt="Carrito de compras" class="cart-icon">
+                    <span class="cart-badge hidden" id="cart-badge">0</span>
+                </div>
+            </nav>
+
+            <h1 class="header__heading">Venta de <span>Guitarras</span></h1>
+        </div>
+    </header>
+
+    <!-- ═══════════════════════════════════════════
+         CART OVERLAY
+         ═══════════════════════════════════════════ -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- ═══════════════════════════════════════════
+         CART SIDEBAR
+         ═══════════════════════════════════════════ -->
+    <aside class="cart-dropdown" id="cart-dropdown">
+        <div class="cart-header">
+            <h2>Tu Carrito</h2>
+            <button class="cart-close" id="cart-close" aria-label="Cerrar carrito">✕</button>
+        </div>
+
+        <div class="cart-items" id="cart-items">
+            <p class="cart-empty" id="cart-empty">Tu carrito está vacío</p>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total">$0</span>
+            </div>
+        </div>
+    </aside>
+
+    <!-- ═══════════════════════════════════════════
+         CATÁLOGO DE PRODUCTOS
+         ═══════════════════════════════════════════ -->
+    <main>
+        <section class="contenido" id="tienda">
+            <h2 class="heading">Nuestra <span>Colección</span></h2>
+            <p class="subheading">Modelos exclusivos con la mejor calidad y sonido</p>
+
+            <div class="productos-grid" id="productos-grid">
+                <!-- Productos renderizados dinámicamente por JavaScript -->
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════
+             CURSOS SECTION
+             ═══════════════════════════════════════════ -->
+        <section class="cursos" id="cursos">
+            <div class="cursos__contenido">
+                <h2>Cursos de <span>Guitarra</span></h2>
+                <p>Aprende a tocar guitarra con nuestros cursos en línea. Desde principiante hasta avanzado, tenemos el curso perfecto para ti.</p>
+                <a href="#" class="cursos__btn">Ver Cursos</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ═══════════════════════════════════════════
+         FOOTER
+         ═══════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="footer__contenido">
+            <img src="img/logo.svg" alt="GuitarLA Logo" class="footer__logo">
+            <nav class="footer__nav">
+                <a href="#">Inicio</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#tienda">Tienda</a>
+                <a href="#blog">Blog</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            <p>GuitarLA - Todos los derechos reservados &copy; 2024</p>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════════════════════════════
+         TOAST NOTIFICATION
+         ═══════════════════════════════════════════ -->
+    <div class="toast" id="toast">Producto agregado al carrito</div>
+
+    <!-- Scripts -->
+    <script src="data/db.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
